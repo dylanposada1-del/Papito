@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mi ejemplo · ¿Quién es mi papá?</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,700&family=Jost:wght@400;500&family=Caveat:wght@600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+  <div class="slideshow" id="slideshow">
+    <img src="https://picsum.photos/seed/papa-ejemplo-01/1920/1080" alt="" />
+    <img src="https://picsum.photos/seed/papa-ejemplo-02/1920/1080" alt="" />
+    <img src="https://picsum.photos/seed/papa-ejemplo-03/1920/1080" alt="" />
+    <img src="https://picsum.photos/seed/papa-ejemplo-04/1920/1080" alt="" />
+    <img src="https://picsum.photos/seed/papa-ejemplo-05/1920/1080" alt="" />
+  </div>
+  <div class="overlay"></div>
+  <div class="grain"></div>
+
+  <a class="home-link" href="../index.html">
+    <span>←</span><span class="label">Inicio</span>
+  </a>
+  <span class="sticky-note">constancia</span>
+
+  <main class="sub-page">
+    <p class="sub-eyebrow">Capítulo tres</p>
+    <h1 class="sub-title">Mi ejemplo</h1>
+
+    <section class="sub-card">
+      <p>
+        Nunca tuviste que sentarme a darme un discurso sobre el esfuerzo, o mejor dicho, no era necesario, cada noche cuando eras contratista te veia llegar temprano en la noche y lo unico que pensaba era en que por fin llego mi papito, cuando me hizo un poquito más grande te veia trasnochandote ayudando, mejorando, como subias de puesto, incluso desde tu pasado todas las cosas increibles que lograbas.
+      </p>
+      <p>
+        Aprendí de ti que las cosas importantes se construyen despacio, con disciplina y perseverancia, incluso ahora con tu proyecto y como haces lo que haces de manera constante.
+      </p>
+      <span class="signature">Te sigueré de cerca hasta pasarte, eso tenlo por seguro.</span>
+    </section>
+
+    <nav class="sub-nav">
+      <a class="nav-arrow prev" href="amigo.html">← Mi amigo</a>
+      <div class="nav-dots" aria-hidden="true">
+        <span></span>
+        <span></span>
+        <span class="current"></span>
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+      <a class="nav-arrow next" href="guia.html">Mi guía →</a>
+    </nav>
+  </main>
+
+  <script src="../script.js"></script>
+  <script>
+    initSlideshow('#slideshow', 6000);
+  </script>
+</body>
+</html>

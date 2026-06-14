@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mi guía · ¿Quién es mi papá?</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,700&family=Jost:wght@400;500&family=Caveat:wght@600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+  <div class="slideshow" id="slideshow">
+    <img src="https://picsum.photos/seed/papa-guia-01/1920/1080" alt="" />
+    <img src="https://picsum.photos/seed/papa-guia-02/1920/1080" alt="" />
+    <img src="https://picsum.photos/seed/papa-guia-03/1920/1080" alt="" />
+    <img src="https://picsum.photos/seed/papa-guia-04/1920/1080" alt="" />
+    <img src="https://picsum.photos/seed/papa-guia-05/1920/1080" alt="" />
+  </div>
+  <div class="overlay"></div>
+  <div class="grain"></div>
+
+  <a class="home-link" href="../index.html">
+    <span>←</span><span class="label">Inicio</span>
+  </a>
+  <span class="sticky-note">brújula</span>
+
+  <main class="sub-page">
+    <p class="sub-eyebrow">Capítulo cuatro</p>
+    <h1 class="sub-title">Mi guía</h1>
+
+    <section class="sub-card">
+      <p>
+        La verdad es que todo lo que haces y todo lo que haz hecho me dejo algo muy claro, quiero seguir los pasos de mi padre, convertirme en esa persona tan admirable, respeable, sabia, brillante y mucho más.
+      </p>
+      <p>
+        Claro que no me la iba a tener facíl pero aún asi me ayudabas, con esa frase que tenia en mi cuarto, la de que lo más importante es la actitud y de que no dejará que me afectará lps pensamientos de los demás ya me ayudó mucho a mejorar como persona, y creeme que ahora veo los resltados, y por todo eso y más que no me alcanza el espacio, gracias, gracias papito.
+      </p>
+      <span class="signature">Gracias por mostrarme el camino.</span>
+    </section>
+
+    <nav class="sub-nav">
+      <a class="nav-arrow prev" href="ejemplo.html">← Mi ejemplo</a>
+      <div class="nav-dots" aria-hidden="true">
+        <span></span>
+        <span></span>
+        <span></span>
+        <span class="current"></span>
+        <span></span>
+        <span></span>
+      </div>
+      <a class="nav-arrow next" href="maestro.html">Mi maestro →</a>
+    </nav>
+  </main>
+
+  <script src="../script.js"></script>
+  <script>
+    initSlideshow('#slideshow', 6000);
+  </script>
+</body>
+</html>

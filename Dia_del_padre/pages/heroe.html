@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mi héroe · ¿Quién es mi papá?</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,700&family=Jost:wght@400;500&family=Caveat:wght@600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+  <div class="slideshow" id="slideshow">
+    <img src="https://picsum.photos/seed/papa-heroe-01/1920/1080" alt="" />
+    <img src="https://picsum.photos/seed/papa-heroe-02/1920/1080" alt="" />
+    <img src="https://picsum.photos/seed/papa-heroe-03/1920/1080" alt="" />
+    <img src="https://picsum.photos/seed/papa-heroe-04/1920/1080" alt="" />
+    <img src="https://picsum.photos/seed/papa-heroe-05/1920/1080" alt="" />
+  </div>
+  <div class="overlay"></div>
+  <div class="grain"></div>
+
+  <a class="home-link" href="../index.html">
+    <span>←</span><span class="label">Inicio</span>
+  </a>
+  <span class="sticky-note">fuerte</span>
+
+  <main class="sub-page">
+    <p class="sub-eyebrow">Capítulo uno</p>
+    <h1 class="sub-title">Mi héroe</h1>
+
+    <section class="sub-card">
+      <p>
+        Desde que era pequeño te veia como Iron Man, venias a casa con un monton de cosas y ver todo lo que hacias me llenaba de orgullo, pero no solo eso, tenia y tengo asombro ver a mi papá hacer todo lo que hacia me hacia sentir tan pequeño a tu lado.
+      </p>
+      <p>
+        Antes eso pensaba...y hoy me doy cuenta que todo era verdad, cuando fui conociendo y dandome cuenta de todo lo que pasaba a mi alrededor, lo primero que vi fue a mi papá dando no solo la milla sino toda una vuelta de más para seguir adelante, a pesar de las dificultades, problemas, tu seguias adeltante y para mi eso te convierte en mi héroe.
+      </p>
+      <span class="signature">Para el papá más impresionante del mundo.</span>
+    </section>
+
+    <nav class="sub-nav">
+      <a class="nav-arrow prev" href="../index.html">← Inicio</a>
+      <div class="nav-dots" aria-hidden="true">
+        <span class="current"></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+      <a class="nav-arrow next" href="amigo.html">Mi amigo →</a>
+    </nav>
+  </main>
+
+  <script src="../script.js"></script>
+  <script>
+    initSlideshow('#slideshow', 6000);
+  </script>
+</body>
+</html>

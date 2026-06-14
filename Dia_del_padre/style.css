@@ -1,0 +1,411 @@
+/* ============================================
+   Día del Padre — hoja de estilos compartida
+   Paleta: cálidos tonos café/sepia con dorado
+   Tipografías: Playfair Display (display) +
+   Jost (cuerpo) + Caveat (notas manuscritas)
+   ============================================ */
+
+:root {
+  --bg-dark: #1c1410;
+  --cream: #f7ecd9;
+  --gold: #d9a858;
+  --terracotta: #c1654b;
+  --overlay-top: rgba(20, 14, 10, 0.25);
+  --overlay-bottom: rgba(15, 10, 8, 0.78);
+  --card-bg: rgba(28, 20, 16, 0.45);
+  --card-border: rgba(217, 168, 88, 0.35);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  font-family: 'Jost', sans-serif;
+  color: var(--cream);
+  overflow-x: hidden;
+}
+
+body {
+  min-height: 100vh;
+  position: relative;
+}
+
+/* ---------- Fondo: slideshow de imágenes ---------- */
+.slideshow {
+  position: fixed;
+  inset: 0;
+  z-index: -2;
+}
+
+.slideshow img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+  transform: scale(1.04);
+  filter: brightness(0.78) saturate(1.05);
+  transition: opacity 1.8s ease-in-out, transform 8s ease-out;
+}
+
+.slideshow img.active {
+  opacity: 1;
+  transform: scale(1);
+}
+
+.overlay {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(180deg, var(--overlay-top) 0%, var(--overlay-bottom) 100%);
+}
+
+/* Textura sutil de grano para dar calidez analógica */
+.grain {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  opacity: 0.06;
+  mix-blend-mode: overlay;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+/* ============================================
+   PÁGINA DE INICIO
+   ============================================ */
+.index-page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  text-align: center;
+  padding: 2rem;
+}
+
+.index-title {
+  font-family: 'Playfair Display', serif;
+  font-weight: 700;
+  font-size: clamp(3rem, 11vw, 8.5rem);
+  line-height: 1.05;
+  color: var(--cream);
+  text-decoration: none;
+  letter-spacing: 0.01em;
+  text-shadow: 0 6px 40px rgba(0, 0, 0, 0.55);
+  transition: color 0.4s ease, text-shadow 0.4s ease, letter-spacing 0.4s ease;
+  cursor: pointer;
+}
+
+.index-title:hover,
+.index-title:focus-visible {
+  color: var(--gold);
+  letter-spacing: 0.03em;
+  text-shadow: 0 0 50px rgba(217, 168, 88, 0.55), 0 6px 40px rgba(0, 0, 0, 0.55);
+}
+
+.index-title .accent {
+  display: block;
+  font-style: italic;
+  color: var(--gold);
+}
+
+.index-hint {
+  margin-top: 2.5rem;
+  font-family: 'Caveat', cursive;
+  font-size: clamp(1.4rem, 3vw, 2.2rem);
+  color: var(--cream);
+  opacity: 0.85;
+  animation: float 2.6s ease-in-out infinite;
+}
+
+.index-hint .heart {
+  color: var(--terracotta);
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+/* Marco decorativo tipo "esquinas de foto" en la pantalla de inicio */
+.corner {
+  position: fixed;
+  width: 46px;
+  height: 46px;
+  border: 2px solid rgba(247, 236, 217, 0.55);
+  z-index: 1;
+}
+.corner.tl { top: 28px; left: 28px; border-right: none; border-bottom: none; }
+.corner.tr { top: 28px; right: 28px; border-left: none; border-bottom: none; }
+.corner.bl { bottom: 28px; left: 28px; border-right: none; border-top: none; }
+.corner.br { bottom: 28px; right: 28px; border-left: none; border-top: none; }
+
+/* ============================================
+   PÁGINAS INTERNAS (Mi héroe, Mi amigo, etc.)
+   ============================================ */
+.sub-page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+  padding: 2.4rem 1.5rem 3rem;
+}
+
+/* enlace para volver al inicio */
+.home-link {
+  position: fixed;
+  top: 1.6rem;
+  left: 1.6rem;
+  z-index: 5;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: 'Jost', sans-serif;
+  font-size: 0.85rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--cream);
+  text-decoration: none;
+  opacity: 0.75;
+  transition: opacity 0.3s ease, transform 0.3s ease;
+  padding: 0.5rem 0.9rem;
+  border: 1px solid rgba(247, 236, 217, 0.3);
+  border-radius: 999px;
+  backdrop-filter: blur(4px);
+}
+.home-link:hover { opacity: 1; transform: translateX(-2px); border-color: var(--gold); }
+
+/* nota adhesiva manuscrita, esquina superior derecha */
+.sticky-note {
+  position: fixed;
+  top: 1.4rem;
+  right: 1.6rem;
+  z-index: 5;
+  font-family: 'Caveat', cursive;
+  font-size: 1.6rem;
+  color: #2b1d12;
+  background: var(--gold);
+  padding: 0.5rem 1.1rem 0.65rem;
+  border-radius: 4px;
+  transform: rotate(5deg);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.35);
+}
+
+/* Eyebrow + título de la sub-página */
+.sub-eyebrow {
+  margin-top: 5.5rem;
+  font-family: 'Caveat', cursive;
+  font-size: clamp(1.3rem, 2.5vw, 1.8rem);
+  color: var(--gold);
+  letter-spacing: 0.04em;
+}
+
+.sub-title {
+  font-family: 'Playfair Display', serif;
+  font-weight: 700;
+  font-size: clamp(2.6rem, 7vw, 5.5rem);
+  color: var(--cream);
+  text-align: center;
+  text-shadow: 0 4px 30px rgba(0, 0, 0, 0.5);
+  margin-top: 0.3rem;
+  margin-bottom: 1.8rem;
+}
+
+/* Tarjeta del párrafo */
+.sub-card {
+  max-width: 700px;
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-radius: 18px;
+  padding: 2.2rem 2.4rem;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 18px 50px rgba(0, 0, 0, 0.35);
+  margin-bottom: auto;
+}
+
+.sub-card p {
+  font-size: clamp(1.05rem, 1.6vw, 1.25rem);
+  line-height: 1.85;
+  color: var(--cream);
+  text-align: justify;
+}
+
+.sub-card p + p {
+  margin-top: 1.1rem;
+}
+
+.sub-card .signature {
+  display: block;
+  margin-top: 1.4rem;
+  font-family: 'Caveat', cursive;
+  font-size: 1.7rem;
+  color: var(--gold);
+  text-align: right;
+}
+
+/* ---------- Navegación inferior ---------- */
+.sub-nav {
+  width: 100%;
+  max-width: 700px;
+  margin-top: 2.6rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.nav-arrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-family: 'Jost', sans-serif;
+  font-size: 0.85rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--cream);
+  text-decoration: none;
+  padding: 0.7rem 1.3rem;
+  border: 1px solid rgba(247, 236, 217, 0.35);
+  border-radius: 999px;
+  background: rgba(28, 20, 16, 0.35);
+  backdrop-filter: blur(6px);
+  transition: all 0.3s ease;
+  white-space: nowrap;
+}
+
+.nav-arrow:hover {
+  border-color: var(--gold);
+  color: var(--gold);
+  transform: translateY(-2px);
+}
+
+.nav-arrow.next { margin-left: auto; }
+
+.nav-dots {
+  display: flex;
+  gap: 0.5rem;
+  flex-shrink: 0;
+}
+
+.nav-dots span {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: rgba(247, 236, 217, 0.3);
+  transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.nav-dots span.current {
+  background: var(--gold);
+  transform: scale(1.35);
+}
+
+/* ============================================
+   PÁGINA FINAL — Feliz Día del Padre
+   ============================================ */
+.final-page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  text-align: center;
+  padding: 2rem;
+  position: relative;
+}
+
+.final-eyebrow {
+  font-family: 'Caveat', cursive;
+  font-size: clamp(1.4rem, 3vw, 2rem);
+  color: var(--gold);
+  margin-bottom: 0.5rem;
+}
+
+.final-title {
+  font-family: 'Playfair Display', serif;
+  font-weight: 700;
+  font-size: clamp(3rem, 10vw, 7.5rem);
+  color: var(--cream);
+  text-shadow: 0 6px 40px rgba(0, 0, 0, 0.55);
+  line-height: 1.1;
+}
+
+.final-title .accent {
+  color: var(--terracotta);
+  font-style: italic;
+}
+
+.final-text {
+  max-width: 620px;
+  margin: 1.8rem auto 2.6rem;
+  font-size: clamp(1.05rem, 1.7vw, 1.3rem);
+  line-height: 1.9;
+}
+
+.final-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-family: 'Jost', sans-serif;
+  font-size: 0.9rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--bg-dark);
+  background: var(--gold);
+  text-decoration: none;
+  padding: 0.9rem 2.1rem;
+  border-radius: 999px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  box-shadow: 0 12px 30px rgba(217, 168, 88, 0.35);
+}
+
+.final-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 16px 36px rgba(217, 168, 88, 0.5);
+}
+
+/* Corazones cayendo en la página final */
+.hearts {
+  position: fixed;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.hearts span {
+  position: absolute;
+  top: -10%;
+  font-size: 1.6rem;
+  color: var(--terracotta);
+  opacity: 0.75;
+  animation: fall linear infinite;
+}
+
+@keyframes fall {
+  to {
+    transform: translateY(110vh) rotate(360deg);
+    opacity: 0;
+  }
+}
+
+/* ---------- Responsivo ---------- */
+@media (max-width: 540px) {
+  .sub-card { padding: 1.6rem 1.4rem; }
+  .sub-nav { flex-wrap: wrap; }
+  .nav-dots { order: 3; width: 100%; justify-content: center; margin-top: 0.6rem; }
+  .home-link span.label { display: none; }
+  .sticky-note { font-size: 1.3rem; }
+}
+
+/* Respeta preferencia de movimiento reducido */
+@media (prefers-reduced-motion: reduce) {
+  .index-hint, .hearts span, .slideshow img { animation: none !important; transition: opacity 0.6s ease !important; }
+  .slideshow img.active { transform: none; }
+}

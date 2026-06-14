@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>¡Feliz Día del Padre!</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,700&family=Jost:wght@400;500&family=Caveat:wght@600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+  <div class="slideshow" id="slideshow">
+    <img src="https://picsum.photos/seed/papa-final-01/1920/1080" alt="" />
+    <img src="https://picsum.photos/seed/papa-final-02/1920/1080" alt="" />
+    <img src="https://picsum.photos/seed/papa-final-03/1920/1080" alt="" />
+    <img src="https://picsum.photos/seed/papa-final-04/1920/1080" alt="" />
+    <img src="https://picsum.photos/seed/papa-final-05/1920/1080" alt="" />
+  </div>
+  <div class="overlay"></div>
+  <div class="grain"></div>
+  <div class="hearts" id="hearts"></div>
+
+  <a class="home-link" href="../index.html">
+    <span>←</span><span class="label">Inicio</span>
+  </a>
+
+  <main class="final-page">
+    <p class="final-eyebrow">Capítulo final · domingo</p>
+    <h1 class="final-title">
+      ¡Feliz <span class="accent">Día</span><br />del Padre!
+    </h1>
+    <p class="final-text">
+      Héroe, amigo, ejemplo, guía, maestro y compañero: eres todo eso y mucho
+      más. Gracias por cada esfuerzo silencioso, cada consejo y cada momento
+      compartido. Hoy es tu día, papá, y lo celebramos con todo el cariño del mundo.
+    </p>
+    <a class="final-btn" href="../index.html">Volver al inicio</a>
+  </main>
+
+  <script src="../script.js"></script>
+  <script>
+    initSlideshow('#slideshow', 6000);
+    spawnHearts('#hearts', 28);
+  </script>
+</body>
+</html>

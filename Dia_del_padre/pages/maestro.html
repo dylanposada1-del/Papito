@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mi maestro · ¿Quién es mi papá?</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,700&family=Jost:wght@400;500&family=Caveat:wght@600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+  <div class="slideshow" id="slideshow">
+    <img src="https://picsum.photos/seed/papa-maestro-01/1920/1080" alt="" />
+    <img src="https://picsum.photos/seed/papa-maestro-02/1920/1080" alt="" />
+    <img src="https://picsum.photos/seed/papa-maestro-03/1920/1080" alt="" />
+    <img src="https://picsum.photos/seed/papa-maestro-04/1920/1080" alt="" />
+    <img src="https://picsum.photos/seed/papa-maestro-05/1920/1080" alt="" />
+  </div>
+  <div class="overlay"></div>
+  <div class="grain"></div>
+
+  <a class="home-link" href="../index.html">
+    <span>←</span><span class="label">Inicio</span>
+  </a>
+  <span class="sticky-note">lecciones</span>
+
+  <main class="sub-page">
+    <p class="sub-eyebrow">Capítulo cinco</p>
+    <h1 class="sub-title">Mi maestro</h1>
+
+    <section class="sub-card">
+      <p>
+        Creo que de entre las cosas que más me enseñaste fue la de ser primero persona, de no perder quien soy y mantenerme firme con lo que creo, a ser respetuoso. Aunque creo que tus discursos son de lo segundo que más me acuerdo, se que cada vez que voy a hablar contigo se qe viene algo muy importante pero no desmenusado sino para que al final pueda inferir y crear un mini camino debajo detras del tuyo, hasta el momento en que pueda cumplir mis sueños.
+      </p>
+        Para mi, tu eres el mejor maestro que he tenido, que ha estado 24/7 conmigo, que sin que me de cuenta me enseñas y ahora que reflexiono me sigo impresionando de lo mucho que me enseñas sin que me de cuenta.
+      <p>
+        .
+      </p>
+      <span class="signature">Mi primer maestro y, sin duda, el mejor.</span>
+    </section>
+
+    <nav class="sub-nav">
+      <a class="nav-arrow prev" href="guia.html">← Mi guía</a>
+      <div class="nav-dots" aria-hidden="true">
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span class="current"></span>
+        <span></span>
+      </div>
+      <a class="nav-arrow next" href="companero.html">Mi compañero →</a>
+    </nav>
+  </main>
+
+  <script src="../script.js"></script>
+  <script>
+    initSlideshow('#slideshow', 6000);
+  </script>
+</body>
+</html>

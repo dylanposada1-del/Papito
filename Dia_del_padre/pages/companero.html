@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mi compañero · ¿Quién es mi papá?</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,700&family=Jost:wght@400;500&family=Caveat:wght@600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+  <div class="slideshow" id="slideshow">
+    <img src="https://picsum.photos/seed/papa-companero-01/1920/1080" alt="" />
+    <img src="https://picsum.photos/seed/papa-companero-02/1920/1080" alt="" />
+    <img src="https://picsum.photos/seed/papa-companero-03/1920/1080" alt="" />
+    <img src="https://picsum.photos/seed/papa-companero-04/1920/1080" alt="" />
+    <img src="https://picsum.photos/seed/papa-companero-05/1920/1080" alt="" />
+  </div>
+  <div class="overlay"></div>
+  <div class="grain"></div>
+
+  <a class="home-link" href="../index.html">
+    <span>←</span><span class="label">Inicio</span>
+  </a>
+  <span class="sticky-note">presente</span>
+
+  <main class="sub-page">
+    <p class="sub-eyebrow">Capítulo seis</p>
+    <h1 class="sub-title">Mi compañero</h1>
+
+    <section class="sub-card">
+      <p>
+        En los días buenos celebraste conmigo como si la victoria también fuera
+        tuya, y en los días difíciles te quedaste cerca, aunque no dijeras
+        mucho. A veces basta con saber que alguien está ahí.
+      </p>
+        <p>
+        Gracias por ser mi compañero, por compartir conmigo el camino, por
+        estar presente en los momentos comunes y en los momentos especiales.
+        </p>
+      <span class="signature">Por todos los días, comunes y especiales, juntos.</span>
+    </section>
+
+    <nav class="sub-nav">
+      <a class="nav-arrow prev" href="maestro.html">← Mi maestro</a>
+      <div class="nav-dots" aria-hidden="true">
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span class="current"></span>
+      </div>
+      <a class="nav-arrow next" href="feliz-dia.html">Feliz día →</a>
+    </nav>
+  </main>
+
+  <script src="../script.js"></script>
+  <script>
+    initSlideshow('#slideshow', 6000);
+  </script>
+</body>
+</html>

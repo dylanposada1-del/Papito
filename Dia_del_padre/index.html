@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head> 
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>¿Quién es mi papá?</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,700&family=Jost:wght@400;500&family=Caveat:wght@600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Fondo: slideshow de 5 imágenes -->
+  <div class="slideshow" id="slideshow">
+    <img src="Imagenes/1.jpeg" alt="" />
+    <img src="Imagenes/2.jpeg" alt="" />
+    <img src="Imagenes/3.jpeg" alt="" />
+  </div>
+  <div class="overlay"></div>
+  <div class="grain"></div>
+ 
+  <span class="corner tl"></span>
+  <span class="corner tr"></span>
+  <span class="corner bl"></span>
+  <span class="corner br"></span>
+
+  <main class="index-page">
+    <a class="index-title" href="pages/heroe.html">
+      ¿Quién es
+      <span class="accent">mi papá?</span>
+    </a>
+    <p class="index-hint">Toca el título para descubrirlo <span class="heart">❤</span></p>
+  </main>
+
+  <script src="script.js"></script>
+  <script>
+    initSlideshow('#slideshow', 5000);
+  </script>
+</body>
+</html>
